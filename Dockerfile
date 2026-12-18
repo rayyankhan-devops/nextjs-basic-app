@@ -9,7 +9,7 @@ RUN npm i
 # souce copy to destination
 COPY . .
 # build appication (next.js)
-RUN npm run
+RUN npm run build
 # expose port
 EXPOSE 3000
 # start application
